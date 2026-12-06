@@ -1,0 +1,7 @@
+# Plain-text lyrics are spread evenly from --start to --end (or the full song).
+Sunset on a two-lane road
+Coffee in the cup holder
+This old truck still knows the way
+Home before the sky turns over
+One line down at the bottom
+Never covering the shot

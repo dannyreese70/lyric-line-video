@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.Python
+*.mp4
+*.wav
+*.aac
+*.m4a
+*.mkv
+*.mov
+*.webm
+/demo/*.mp4
+/demo/*.wav
+# Keep the demo GIF and PNG in the repo
+*.ass
+.DS_Store
